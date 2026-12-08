@@ -1,6 +1,8 @@
 # Bilal Bakrim
 
-Développeur web full-stack, formé en BUT Informatique à l'IUT Paris Rives de Seine (Université Paris Cité).
+**DevSecOps**, formé en BUT Informatique à l'IUT Paris Rives de Seine (Université Paris Cité).
+
+🪐 **Portfolio 3D : [bilbak.github.io](https://bilbak.github.io)** : un voyage dans l'espace où chaque projet est une planète.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
