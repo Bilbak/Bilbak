@@ -25,5 +25,6 @@ Développeur web full-stack, formé en BUT Informatique à l'IUT Paris Rives de 
 | Projet | Description | Stack |
 |---|---|---|
 | [**Mastermind**](https://github.com/Bilbak/sae-mastermind-vbnet) | Jeu de bureau à deux joueurs, avec statistiques et paramètres | VB.NET, WinForms |
+| [**Graphes & Dijkstra**](https://github.com/Bilbak/sae-graphes-dijkstra-java) | 4 représentations de graphes et une étude de performances de Dijkstra (jusqu'à 1M de sommets) | Java, JUnit |
 | [**Jeu de Go**](https://github.com/Bilbak/projet-jeu-de-go-java) | Jeu de Go en console : captures, libertés, IA aléatoire | Java |
 | [**Site CASBT**](https://github.com/Bilbak/sae-site-casbt) | Site d'une communauté d'agglomération en Guadeloupe | HTML, CSS, JS |
